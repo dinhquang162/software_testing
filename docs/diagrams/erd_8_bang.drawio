@@ -1,0 +1,243 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T14:15:00.000Z" agent="PickleBook" version="24.0.0">
+  <diagram id="erd-picklebook-8" name="ERD 8 bang - PickleBook">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1540" pageHeight="1160" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="SƠ ĐỒ THỰC THỂ KẾT HỢP (ERD – 8 BẢNG) – HỆ THỐNG ĐẶT SÂN PICKLEBALL (PICKLEBOOK)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#1e3a5f;" vertex="1" parent="1">
+          <mxGeometry x="60" y="10" width="1360" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- 1. Người dùng -->
+        <mxCell id="tbl_user" value="Người dùng" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#1e3a8a;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="60" y="90" width="320" height="226" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" value="PK  Mã người dùng : INTEGER" style="text;strokeColor=none;fillColor=#eff6ff;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_user"><mxGeometry y="28" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u2" value="UK  Tên đăng nhập : VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="50" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u3" value="      Mật khẩu : VARCHAR(128)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="72" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u4" value="      Họ và tên : VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="94" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u5" value="UK  Email : VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="116" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u6" value="UK  Số điện thoại : VARCHAR(10)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="138" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u7" value="      Vai trò : Khách | Nhân viên | Quản trị" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="160" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u8" value="      Là khách cố định : BOOLEAN" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="182" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="u9" value="      Ngày tạo : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_user"><mxGeometry y="204" width="320" height="22" as="geometry" /></mxCell>
+
+        <!-- 2. Sân Pickleball -->
+        <mxCell id="tbl_court" value="Sân Pickleball" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#14532d;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="60" y="400" width="320" height="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="PK  Mã sân : INTEGER" style="text;strokeColor=none;fillColor=#f0fdf4;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_court"><mxGeometry y="28" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c2" value="UK  Tên sân : VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="50" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c3" value="      Mô tả : TEXT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="72" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c4" value="      Giá giờ thường : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="94" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c5" value="      Giá giờ vàng (16–21h) : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="116" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c6" value="      Phụ thu cuối tuần : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="138" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c7" value="      Trạng thái : Hoạt động | Bảo trì" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="160" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c8" value="      Ngày tạo : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="182" width="320" height="22" as="geometry" /></mxCell>
+        <mxCell id="c9" value="      Ngày cập nhật : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_court"><mxGeometry y="204" width="320" height="22" as="geometry" /></mxCell>
+
+        <!-- 3. Mã giảm giá -->
+        <mxCell id="tbl_voucher" value="Mã giảm giá" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fef3c7;strokeColor=#b45309;fontColor=#78350f;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="90" width="340" height="336" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="PK  Mã khuyến mãi : INTEGER" style="text;strokeColor=none;fillColor=#fffbeb;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_voucher"><mxGeometry y="28" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v2" value="UK  Mã nhập (Code) : VARCHAR(30)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="50" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v3" value="      Mô tả : VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="72" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v4" value="      Loại giảm : Phần trăm | Cố định" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="94" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v5" value="      Giá trị giảm : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="116" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v6" value="      Mức giảm tối đa : DECIMAL(12,0)?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="138" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v7" value="      Tiền sân tối thiểu : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="160" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v8" value="      Đối tượng : Tất cả | Chỉ khách cố định" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="182" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v9" value="      Thời gian bắt đầu : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="204" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v10" value="      Thời gian kết thúc : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="226" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v11" value="      Giới hạn lượt dùng tổng : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="248" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v12" value="      Số lượt đã dùng : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="270" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v13" value="      Giới hạn lượt/khách : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="292" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="v14" value="      Trạng thái kích hoạt : BOOLEAN" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_voucher"><mxGeometry y="314" width="340" height="22" as="geometry" /></mxCell>
+
+        <!-- 4. Đơn đặt sân -->
+        <mxCell id="tbl_booking" value="Đơn đặt sân" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#e0e7ff;strokeColor=#4338ca;fontColor=#312e81;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="530" y="90" width="350" height="556" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" value="PK  Mã đơn đặt : INTEGER" style="text;strokeColor=none;fillColor=#eef2ff;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_booking"><mxGeometry y="28" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b2" value="UK  Mã hiển thị đơn : VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="50" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b3" value="FK  Mã người dùng : INTEGER (NULL nếu vãng lai)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="72" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b4" value="      Tên khách vãng lai : VARCHAR(100)?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="94" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b5" value="      SĐT khách vãng lai : VARCHAR(10)?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="116" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b6" value="FK  Người tạo đơn : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="138" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b7" value="FK  Mã sân : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="160" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b8" value="FK  Mã giảm giá : INTEGER?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="182" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b9" value="      Ngày chơi : DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="204" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b10" value="      Giờ bắt đầu : TIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="226" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b11" value="      Giờ kết thúc : TIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="248" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b12" value="      Tổng số giờ : DECIMAL(4,1)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="270" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b13" value="      Tiền sân gốc : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="292" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b14" value="      Tiền được giảm : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="314" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b15" value="      Tiền sân sau giảm : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="336" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b16" value="      Tỷ lệ cọc : INTEGER (30 | 50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="358" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b17" value="      Tiền cọc phải đóng : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="380" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b18" value="      Đã thanh toán cọc : BOOLEAN" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="402" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b19" value="      Tiền hoàn cọc : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="424" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b20" value="      Trạng thái đơn : VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="446" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b21" value="      Ghi chú : TEXT?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="468" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b22" value="      Thời điểm hủy : DATETIME?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="490" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b23" value="      Ngày tạo : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="512" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="b24" value="      Ngày cập nhật : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_booking"><mxGeometry y="534" width="350" height="22" as="geometry" /></mxCell>
+
+        <!-- 5. Đơn dịch vụ -->
+        <mxCell id="tbl_so" value="Đơn dịch vụ" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fce7f3;strokeColor=#be185d;fontColor=#831843;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="480" width="340" height="226" as="geometry" />
+        </mxCell>
+        <mxCell id="so1" value="PK  Mã đơn dịch vụ : INTEGER" style="text;strokeColor=none;fillColor=#fdf2f8;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_so"><mxGeometry y="28" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so2" value="UK  Mã hiển thị đơn : VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="50" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so3" value="FK  Mã đơn đặt sân : INTEGER? (NULL nếu POS)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="72" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so4" value="      Loại đơn : Kèm đặt sân | Bán lẻ tại quầy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="94" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so5" value="FK  Người tạo đơn : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="116" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so6" value="      Tổng tiền dịch vụ : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="138" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so7" value="      Trạng thái : Chờ TT | Đã TT | Đã hủy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="160" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so8" value="      Đã hoàn kho : BOOLEAN (chống cộng đúp)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="182" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="so9" value="      Ngày tạo : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_so"><mxGeometry y="204" width="340" height="22" as="geometry" /></mxCell>
+
+        <!-- 6. Thanh toán -->
+        <mxCell id="tbl_pay" value="Thanh toán" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffedd5;strokeColor=#c2410c;fontColor=#7c2d12;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="60" y="770" width="340" height="226" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="PK  Mã giao dịch : INTEGER" style="text;strokeColor=none;fillColor=#fff7ed;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_pay"><mxGeometry y="28" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p2" value="FK  Mã đơn đặt sân : INTEGER?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="50" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p3" value="FK  Mã đơn dịch vụ : INTEGER?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="72" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p4" value="      Loại GD : Cọc | TT cuối | Bán lẻ | Hoàn cọc" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="94" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p5" value="      Số tiền : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="116" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p6" value="      Phương thức : Tiền mặt | CK | Ví (mô phỏng)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="138" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p7" value="      Thời điểm giao dịch : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="160" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p8" value="FK  Nhân viên xử lý : INTEGER?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="182" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="p9" value="      Ghi chú : VARCHAR(255)?" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_pay"><mxGeometry y="204" width="340" height="22" as="geometry" /></mxCell>
+
+        <!-- 7. Chi tiết đơn dịch vụ -->
+        <mxCell id="tbl_soi" value="Chi tiết đơn dịch vụ" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f3e8ff;strokeColor=#7e22ce;fontColor=#581c87;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="530" y="790" width="350" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="si1" value="PK  Mã chi tiết : INTEGER" style="text;strokeColor=none;fillColor=#faf5ff;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_soi"><mxGeometry y="28" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="si2" value="FK  Mã đơn dịch vụ : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_soi"><mxGeometry y="50" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="si3" value="FK  Mã mặt hàng : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_soi"><mxGeometry y="72" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="si4" value="      Số lượng : INTEGER (&gt; 0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_soi"><mxGeometry y="94" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="si5" value="      Đơn giá tại thời điểm bán : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_soi"><mxGeometry y="116" width="350" height="22" as="geometry" /></mxCell>
+        <mxCell id="si6" value="      Thành tiền : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_soi"><mxGeometry y="138" width="350" height="22" as="geometry" /></mxCell>
+
+        <!-- 8. Nước uống & Đồ thuê -->
+        <mxCell id="tbl_item" value="Nước uống &amp; Đồ thuê" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ccfbf1;strokeColor=#0f766e;fontColor=#134e4a;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="770" width="340" height="226" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" value="PK  Mã mặt hàng : INTEGER" style="text;strokeColor=none;fillColor=#f0fdfa;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;fontStyle=1;" vertex="1" parent="tbl_item"><mxGeometry y="28" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i2" value="UK  Tên mặt hàng : VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="50" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i3" value="      Nhóm : Nước uống | Đồ thuê" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="72" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i4" value="      Đơn vị tính : VARCHAR(30)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="94" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i5" value="      Đơn giá : DECIMAL(12,0)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="116" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i6" value="      Số lượng tồn/khả dụng : INTEGER" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="138" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i7" value="      Trạng thái kinh doanh : BOOLEAN" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="160" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i8" value="      Ngày tạo : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="182" width="340" height="22" as="geometry" /></mxCell>
+        <mxCell id="i9" value="      Ngày cập nhật : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=11;" vertex="1" parent="tbl_item"><mxGeometry y="204" width="340" height="22" as="geometry" /></mxCell>
+
+        <!-- Relationships (11 relations matching 03_database.md) -->
+        <!-- 1. Người dùng (0..1) -> Đơn đặt sân (0..N) [đặt sân] -->
+        <mxCell id="e1" value="đặt sân (0..1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1d4ed8;strokeWidth=1.5;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tbl_user" target="tbl_booking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="455" y="162" /><mxPoint x="455" y="162" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 2. Người dùng (1) -> Đơn đặt sân (0..N) [người tạo đơn] -->
+        <mxCell id="e2" value="tạo đơn (1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=1.3;dashed=1;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tbl_user" target="tbl_booking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="380" y="232" /><mxPoint x="530" y="232" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 3. Sân Pickleball (1) -> Đơn đặt sân (0..N) -->
+        <mxCell id="e3" value="được đặt (1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#15803d;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tbl_court" target="tbl_booking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="455" y="510" /><mxPoint x="455" y="510" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 4. Mã giảm giá (0..1) -> Đơn đặt sân (0..N) -->
+        <mxCell id="e4" value="áp dụng (0..1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#b45309;strokeWidth=1.5;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tbl_voucher" target="tbl_booking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="960" y="260" /><mxPoint x="960" y="260" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 5. Đơn đặt sân (0..1) -> Đơn dịch vụ (0..N) -->
+        <mxCell id="e5" value="kèm đặt sân (0..1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#be185d;strokeWidth=1.5;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tbl_booking" target="tbl_so">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="960" y="560" /><mxPoint x="960" y="560" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 6. Người dùng (1) -> Đơn dịch vụ (0..N) [tạo đơn DV] - top & outer right corridor -->
+        <mxCell id="e6" value="tạo đơn DV (1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=1.3;dashed=1;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" edge="1" parent="1" source="tbl_user" target="tbl_so">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="58" />
+              <mxPoint x="1450" y="58" />
+              <mxPoint x="1450" y="593" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 7. Đơn dịch vụ (1) -> Chi tiết đơn dịch vụ (1..N) -->
+        <mxCell id="e7" value="gồm (1 : 1..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7e22ce;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;entryX=1;entryY=0.3;" edge="1" parent="1" source="tbl_so" target="tbl_soi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="650" />
+              <mxPoint x="960" y="838" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 8. Nước uống & Đồ thuê (1) -> Chi tiết đơn dịch vụ (0..N) -->
+        <mxCell id="e8" value="thuộc (1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0f766e;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tbl_item" target="tbl_soi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="960" y="895" /><mxPoint x="960" y="895" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 9. Người dùng (0..1) -> Thanh toán (0..N) [nhân viên xử lý] - outer left corridor -->
+        <mxCell id="e9" value="xử lý (0..1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=1.3;dashed=1;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="tbl_user" target="tbl_pay">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="22" y="203" />
+              <mxPoint x="22" y="883" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 10. Đơn đặt sân (0..1) -> Thanh toán (0..N) -->
+        <mxCell id="e10" value="GD sân (0..1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c2410c;strokeWidth=1.5;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.2;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="tbl_booking" target="tbl_pay">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="695" />
+              <mxPoint x="230" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 11. Đơn dịch vụ (0..1) -> Thanh toán (0..N) -->
+        <mxCell id="e11" value="GD POS / DV (0..1 : 0..N)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#c2410c;strokeWidth=1.5;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" edge="1" parent="1" source="tbl_so" target="tbl_pay">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1210" y="730" />
+              <mxPoint x="349" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" value="Ghi chú: PK = Khóa chính  |  FK = Khóa ngoại  |  UK = Duy nhất (Unique)  |  ? = Cho phép NULL  |  Đường nét đứt = quan hệ tham chiếu người thao tác / xử lý  |  Khớp 100% docs/03_database.md" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;fontSize=11;fontColor=#334155;align=center;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1050" width="1320" height="36" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

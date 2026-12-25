@@ -1,0 +1,21 @@
+# Thu muc rieng khong day len GitHub
+biểu mẫu/
+
+# Python & Virtualenv
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Django / SQLite
+*.sqlite3-journal
+media/
+
+# Test reports & IDE
+.pytest_cache/
+htmlcov/
+playwright-report/
+test-results/
+.vscode/
+~$*.docx
